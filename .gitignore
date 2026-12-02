@@ -5,3 +5,5 @@ __pycache__/
 .streamlit/secrets.toml
 req_clean.txt
 .DS_Store
+
+**/secrets.toml
